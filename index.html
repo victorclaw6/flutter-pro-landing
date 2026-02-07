@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flutter за 30 дней от нуля до первого приложения</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h2>Flutter<span>30</span></h2>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#features">Преимущества</a></li>
+                    <li><a href="#program">Программа</a></li>
+                    <li><a href="#target">Для кого</a></li>
+                    <li><a href="#testimonials">Отзывы</a></li>
+                    <li><a href="#pricing">Цена</a></li>
+                    <li><a href="#form" class="cta-button">Начать учиться</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Стань разработчиком на Flutter за 30 дней</h1>
+                <p class="hero-subtitle">От новичка до первого приложения с нуля</p>
+                <div class="hero-cta">
+                    <a href="#form" class="cta-button">Начать учиться за 990 руб</a>
+                    <p class="hero-price">Вместо 4990 руб</p>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://placehold.co/600x400/6366F1/FFFFFF?text=Flutter+Course" alt="Flutter Course">
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок "Что ты получишь" -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Что ты получишь</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Видеоуроки</h3>
+                    <p>30 подробных видеоуроков по 15-20 минут</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Исходники</h3>
+                    <p>Полный код всех проектов и примеров</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Чат поддержки</h3>
+                    <p>Доступ к закрытому чату с преподавателем</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Сертификат</h3>
+                    <p>Международный сертификат по окончании</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Практика</h3>
+                    <p>Домашние задания с проверкой</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Материалы</h3>
+                    <p>Полезные статьи и дополнительные материалы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок "Программа курса" -->
+    <section class="program" id="program">
+        <div class="container">
+            <h2 class="section-title">Программа курса</h2>
+            <div class="program-timeline">
+                <div class="program-day">
+                    <div class="day-number">1</div>
+                    <div class="day-content">
+                        <h3>Установка и первый Hello World</h3>
+                        <p>Настройка среды разработки, создание первого приложения</p>
+                    </div>
+                </div>
+                <div class="program-day">
+                    <div class="day-number">2</div>
+                    <div class="day-content">
+                        <h3>Виджеты и основы интерфейса</h3>
+                        <p>Изучение основных виджетов Flutter, создание UI</p>
+                    </div>
+                </div>
+                <div class="program-day">
+                    <div class="day-number">3</div>
+                    <div class="day-content">
+                        <h3>Работа с текстом и стилями</h3>
+                        <p>Типографика, стили, темы приложения</p>
+                    </div>
+                </div>
+                <div class="program-day">
+                    <div class="day-number">4</div>
+                    <div class="day-content">
+                        <h3>Кнопки и обработка нажатий</h3>
+                        <p>Интерактивные элементы, обработка событий</p>
+                    </div>
+                </div>
+                <div class="program-day">
+                    <div class="day-number">5</div>
+                    <div class="day-content">
+                        <h3>Навигация между экранами</h3>
+                        <p>Маршрутизация, передача данных между экранами</p>
+                    </div>
+                </div>
+                <!-- Остальные дни можно добавить по аналогии -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок "Для кого" -->
+    <section class="target-audience" id="target">
+        <div class="container">
+            <h2 class="section-title">Для кого этот курс</h2>
+            <div class="target-content">
+                <div class="target-item">
+                    <div class="target-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="target-text">
+                        <h3>Новички без опыта</h3>
+                        <p>Полный курс для тех, кто никогда не программировал</p>
+                    </div>
+                </div>
+                <div class="target-item">
+                    <div class="target-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="target-text">
+                        <h3>Веб-разработчики</h3>
+                        <p>Для тех, кто хочет войти в мобильную разработку</p>
+                    </div>
+                </div>
+                <div class="target-item">
+                    <div class="target-icon">
+                        <i class="fas fa-mobile"></i>
+                    </div>
+                    <div class="target-text">
+                        <h3>Желающие создать приложение</h3>
+                        <p>Для тех, кто хочет реализовать свою идею в приложении</p>
+                    </div>
+                </div>
+                <div class="target-item">
+                    <div class="target-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="target-text">
+                        <h3>Переход с других языков</h3>
+                        <p>Для программистов, желающих освоить Flutter</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок отзывов -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Отзывы студентов</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Анна Петрова">
+                        <div class="testimonial-info">
+                            <h3>Анна Петрова</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Курс помог мне перейти с веб-разработки в мобильную. За месяц стал уверенно писать приложения на Flutter!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Иван Сидоров">
+                        <div class="testimonial-info">
+                            <h3>Иван Сидоров</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Отличная структура курса, все по полочкам. Особенно понравилась практика каждый день."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Мария Козлова">
+                        <div class="testimonial-info">
+                            <h3>Мария Козлова</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"С нуля до первого приложения за 30 дней - реально! Спасибо за качественные материалы."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Алексей Волков">
+                        <div class="testimonial-info">
+                            <h3>Алексей Волков</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Лучший курс для начинающих Flutter разработчиков. Поддержка преподавателя на высшем уровне."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок цены -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Цена курса</h2>
+            <div class="pricing-card">
+                <div class="price-header">
+                    <h3>Полный курс</h3>
+                    <div class="price-original">4990 руб</div>
+                    <div class="price-discount">990 руб</div>
+                </div>
+                <div class="price-content">
+                    <ul>
+                        <li><i class="fas fa-check"></i> Все 30 видеоуроков</li>
+                        <li><i class="fas fa-check"></i> Исходники проектов</li>
+                        <li><i class="fas fa-check"></i> Домашние задания</li>
+                        <li><i class="fas fa-check"></i> Чат поддержки</li>
+                        <li><i class="fas fa-check"></i> Сертификат</li>
+                    </ul>
+                </div>
+                <div class="price-footer">
+                    <p>Акция действует только сегодня!</p>
+                    <a href="#form" class="cta-button">Хочу на курс</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма регистрации -->
+    <section class="form-section" id="form">
+        <div class="container">
+            <h2 class="section-title">Записаться на курс</h2>
+            <form class="registration-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Ваш email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Ваш телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Ваш Telegram" required>
+                </div>
+                <button type="submit" class="cta-button">Хочу на курс</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Flutter<span>30</span></h2>
+                    <p>Курс по Flutter за 30 дней</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Договор оферты</a>
+                    <a href="#">Контакты</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Flutter за 30 дней. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
